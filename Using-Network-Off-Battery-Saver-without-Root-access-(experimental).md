@@ -70,6 +70,8 @@ Just copy each command (one line at a time), paste it into the terminal/powershe
 
 Now try running _Network Off Battery Saver_ and see if it can turn cellular data on/off as well as wifi.
 
+Note: You may be able to get by with only allowing some of those permissions.  Try them one at a time and see (and please let me know the results).
+
 ## WARNINGS
 Do be aware that in running the above commands, you are giving _Network Off Battery Saver_ a lot of powerful permissions to do things on your device.  It doesn't actually do any of those things, except turn cellular data on and off.  (You can verify this by looking at the source code elsewhere in this repository).
 
