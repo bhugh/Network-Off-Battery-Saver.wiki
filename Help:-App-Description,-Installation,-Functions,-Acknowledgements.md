@@ -9,7 +9,7 @@ Tap the buttons to select operation mode. Switching modes can take a few seconds
 INSTALLATION
 Because the app is not installed from the Play Store, you'll have to enable permission to install outside apps. Also it is helpful to put your device in Airplane Mode while installing outside apps--prevents Play Protect from interrupting app installation with a mysterious and un-helpful message.
 
-See the [Troubleshooting] page for more details
+See the [Troubleshooting](https://github.com/bhugh/Network-Off-Battery-Saver/wiki/Troubleshooting) page for more details
 
 ROOTED DEVICE REQUIRED
 
