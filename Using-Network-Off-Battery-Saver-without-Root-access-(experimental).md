@@ -59,3 +59,5 @@ In your Terminal, Powershell, or Command Prompt window (as described above), iss
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.WRITE_SETTINGS
 
 Just copy each command (one line at a time), paste it into the terminal/powershell window, and hit enter.
+
+Now try running _Network Off Battery Saver_ and see if it can turn cellular data on/off as well as wifi.
