@@ -69,3 +69,8 @@ In your Terminal, Powershell, or Command Prompt window (as described above), iss
 Just copy each command (one line at a time), paste it into the terminal/powershell window, and hit enter.
 
 Now try running _Network Off Battery Saver_ and see if it can turn cellular data on/off as well as wifi.
+
+## WARNINGS
+Do be aware that in running the above commands, you are giving _Network Off Battery Saver_ a lot of powerful permissions to do things on your device.  It doesn't actually do any of those things, except turn cellular data on and off.  (You can verify this by looking at the source code elsewhere in this repository.
+
+Nevertheless, you should definitely think twice before giving any app these powerful permissions.
