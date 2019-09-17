@@ -74,3 +74,9 @@ Now try running _Network Off Battery Saver_ and see if it can turn cellular data
 Do be aware that in running the above commands, you are giving _Network Off Battery Saver_ a lot of powerful permissions to do things on your device.  It doesn't actually do any of those things, except turn cellular data on and off.  (You can verify this by looking at the source code elsewhere in this repository).
 
 Nevertheless, you should definitely think twice before giving any app these powerful permissions.
+
+This is an experimental procedure and may or may not work with your device.
+
+With adb you can do many things to your phone, up to and including erasing everything on it.
+
+If you only issue the commands above exactly as written, you won't change anything but the _Network Off Battery Saver_ permissions--which you can remove completely by simply uninstalling the app.
