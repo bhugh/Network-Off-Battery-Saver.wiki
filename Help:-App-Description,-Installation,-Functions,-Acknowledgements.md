@@ -7,6 +7,7 @@ Users have achieved 1% battery use per hour or less, during screen off periods--
 Tap the buttons to select operation mode. Switching modes can take a few seconds.
 
 INSTALLATION
+
 Because the app is not installed from the Play Store, you'll have to enable permission to install outside apps. Also it is helpful to put your device in Airplane Mode while installing outside apps--prevents Play Protect from interrupting app installation with a mysterious and un-helpful message.
 
 See the [Troubleshooting](https://github.com/bhugh/Network-Off-Battery-Saver/wiki/Troubleshooting) page for more details
@@ -52,9 +53,11 @@ SOFT BEEPS TO INDICATE STATUS
 You can enable sound - soft beeps let you know when networks are enabled (low pitch, long) or disabled (medium pitch/medium long when screen first goes off, then high pitch/short when the network actually turns off). These sounds are useful for understanding what is happening when the screen is off. 
 
 NOTIFICATIONS TO INDICATE STATUS
+
 Notifications will indicate when the network is turned on and off. You can disable notifications on the main screen. 
 
 PERIODIC NETWORK WAKEUP
+
 Periodically the network will wake up for a few minutes to allow apps to sync. Generally, Dozing apps will take that opportunity to sync and do needed networking tasks at that time. This helps ease network load when you turn the screen back on. 
 
 Tweak the wakeup settings on the Set page. 
@@ -88,11 +91,13 @@ It's like a partial Airline Mode - for occasions when you want to save battery b
 * Temporary Network On: If you have a particular reason you need network on for a period, you can set the minutes needed and click "Temp Net On" This is useful if, for example, you have certain files you need to upload or download occasionally, they take a while to complete, and you don't want to keep screen on to complete them. 
 
 WHY A "USELESS NOTIFICATION"? 
+
 The app posts a "useless notification" when it starts. You should hide these. They are important to the app's function (the app is based on Tasker, which also uses the same type of notifications) but you can hide them so they don't clutter your device.
 
 This is in addition to the actually useful notifications mentioned above. 
 
 NOTES AND ACKNOWLEDGEMENTS 
+
 This app was made for use on my own device and for my own purposes. If it helps you, great. If it doesn't, just uninstall it. No warrantee, express or implied. 
 
 The app saves a few variables to retain app state on restart. It saves a log file you can view. It doesn't phone home or have ads. It just turns the networks on and off and (if desired) shows a few notifications that it has done so. 
