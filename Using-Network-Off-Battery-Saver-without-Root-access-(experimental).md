@@ -1,10 +1,16 @@
 This is an experimental functionality for those without rooted devices.
 
-To use without root access, two basic steps are required:
+Everything in the _Network Off Battery Saver_ app works just fine without root access on your device.
+
+But the one thing that _Network Off Battery Saver_ can't do without root access is turn the cellular data access on or off.
+
+Using the instructions below, you should be able to give _Network Off Battery Saver_ two additional permissions that will allow it to work.
+
+To use _Network Off Battery Saver_ without root access, two basic steps are required:
 
 **1. Install adb on your computer.** adb allows you to control certain settings on your phone.
 
-**2. Connect your phone to your computer using a USB cord and use adb to change one permissions setting on your phone.**
+**2. Connect your phone to your computer using a USB cord and use adb to change two permission settings on your phone.**
 
 If you already have adb installed on your computer and know how to use it, you can skip directly to Step 2.
 
@@ -44,7 +50,7 @@ In detail:
 
 Instructions are from [MakeUseOf](https://www.makeuseof.com/tag/android-adb-apps/). Visit that page for more info and illustrations of each step.
 
-## Use adb to change two permission settings on your phone
+## 2. Use adb to change two permission settings on your phone
 
 In your Terminal, Powershell, or Command Prompt window (as described above), issue these two commands:
 
