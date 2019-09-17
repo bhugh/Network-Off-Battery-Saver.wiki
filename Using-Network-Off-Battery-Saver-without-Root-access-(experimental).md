@@ -50,6 +50,8 @@ In detail:
 
 Instructions are from [MakeUseOf](https://www.makeuseof.com/tag/android-adb-apps/). Visit that page for more info and illustrations of each step.
 
+A second similar, but briefer, set of instructions is [here](https://tasker.joaoapps.com/userguide/en/help/ah_secure_setting_grant.html).
+
 ## 2. Use adb to change two permission settings on your phone
 
 In your Terminal, Powershell, or Command Prompt window (as described above), issue these two commands:
