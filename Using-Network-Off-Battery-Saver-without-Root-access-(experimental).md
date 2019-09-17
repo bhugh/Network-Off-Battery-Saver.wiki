@@ -10,7 +10,7 @@ To use _Network Off Battery Saver_ without root access, two basic steps are requ
 
 **1. Install adb on your computer.** adb allows you to control certain settings on your phone.
 
-**2. Connect your phone to your computer using a USB cord and use adb to change two permission settings on your phone.**
+**2. Connect your phone to your computer using a USB cord and use adb to change a few permission settings on your phone.**
 
 If you already have adb installed on your computer and know how to use it, you can skip directly to Step 2.
 
@@ -52,13 +52,19 @@ Instructions are from [MakeUseOf](https://www.makeuseof.com/tag/android-adb-apps
 
 A second similar, but briefer, set of instructions is [here](https://tasker.joaoapps.com/userguide/en/help/ah_secure_setting_grant.html).
 
-## 2. Use adb to change two permission settings on your phone
+## 2. Use adb to change a few permission settings on your phone
 
-In your Terminal, Powershell, or Command Prompt window (as described above), issue these two commands:
+In your Terminal, Powershell, or Command Prompt window (as described above), issue these commands:
 
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.WRITE_SECURE_SETTINGS
 
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.WRITE_SETTINGS
+
+    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.READ_PHONE_STATE
+
+    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.CHANGE_BACKGROUND_DATA_SETTING
+
+    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.CHANGE_BACKGROUND_DATA_SETTINGS
 
 Just copy each command (one line at a time), paste it into the terminal/powershell window, and hit enter.
 
