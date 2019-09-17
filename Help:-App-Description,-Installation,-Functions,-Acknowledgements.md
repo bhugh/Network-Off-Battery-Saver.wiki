@@ -16,7 +16,7 @@ ROOTED DEVICE REQUIRED
 
 Without root the app can't control mobile data--so running it will be worse than useless. 
 
-So if you don't have root, don't run the app. 
+So if you don't have root, don't run the app--unless you want to [try the one cool trick that allows you to run the app on a non-rooted phone](https://github.com/bhugh/Network-Off-Battery-Saver/wiki/Using-Network-Off-Battery-Saver-without-Root-access-(experimental)).
 
 And if you do have root, go into your root/superuser manager and double check that Network Off Battery Saver has root permission. 
 
