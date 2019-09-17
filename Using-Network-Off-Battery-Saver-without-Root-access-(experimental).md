@@ -56,8 +56,6 @@ A second similar, but briefer, set of instructions is [here](https://tasker.joao
 
 In your Terminal, Powershell, or Command Prompt window (as described above), issue these commands:
 
-    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.WRITE_SETTINGS
-
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.CHANGE_BACKGROUND_DATA_SETTING
 
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.CHANGE_BACKGROUND_DATA_SETTINGS
