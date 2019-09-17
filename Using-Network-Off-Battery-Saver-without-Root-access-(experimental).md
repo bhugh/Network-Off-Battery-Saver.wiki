@@ -6,6 +6,8 @@ To use without root access, two basic steps are required:
 
 **2. Connect your phone to your computer using a USB cord and use adb to change one permissions setting on your phone.**
 
+If you already have adb installed on your computer and know how to use it, you can skip directly to Step 2.
+
 In detail:
 
 ## 1. Install adb on your computer
