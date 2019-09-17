@@ -4,7 +4,10 @@ This Android app turns off wifi and mobile data when the screen is off. They tur
 
 This can save large amounts of battery.
 
-The app can be installed and run as a regular Android app (installable .apk) OR run under [https://tasker.joaoapps.com](Tasker) as a project.
+The app can be installed and run in two ways:
+
+* As a regular Android app (installable .apk) - just download and install 
+* Run under [Tasker](https://tasker.joaoapps.com) as a Tasker Project.
 
 Users have achieved 1% battery use per hour or less, during screen off periods.
 
