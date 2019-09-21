@@ -58,7 +58,11 @@ In your Terminal, Powershell, or Command Prompt window (as described above), iss
 
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.CHANGE_BACKGROUND_DATA_SETTING
 
-    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.CHANGE_BACKGROUND_DATA_SETTINGS
+    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.RECEIVE_BOOT_COMPLETED
+
+    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.DISABLE_KEYGUARD
+
+    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.WRITE_SETTINGS
 
 Just copy each command (one line at a time), paste it into the terminal/powershell window, and hit enter.
 
