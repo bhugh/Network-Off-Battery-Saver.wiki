@@ -1,5 +1,7 @@
 This is an experimental functionality for those without rooted devices.
 
+### _**UPDATE: This method does not seem to work, sorry.**_
+
 Everything in the _Network Off Battery Saver_ app works just fine without root access on your device.
 
 But the one thing that _Network Off Battery Saver_ can't do without root access is turn the cellular data access on or off.
@@ -56,13 +58,18 @@ A second similar, but briefer, set of instructions is [here](https://tasker.joao
 
 In your Terminal, Powershell, or Command Prompt window (as described above), issue these commands:
 
+    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.WRITE_SECURE_SETTINGS
+
+    .\adb -d shell appops set com.bbjproductions.android.networkoffbatterysaver WRITE_SETTINGS allow
+
+
+
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.CHANGE_BACKGROUND_DATA_SETTING
 
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.RECEIVE_BOOT_COMPLETED
 
     .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.DISABLE_KEYGUARD
 
-    .\adb -d shell pm grant com.bbjproductions.android.networkoffbatterysaver android.permission.WRITE_SETTINGS
 
 Just copy each command (one line at a time), paste it into the terminal/powershell window, and hit enter.
 
